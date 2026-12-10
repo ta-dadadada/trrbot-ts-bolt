@@ -34,7 +34,7 @@ npm test
 
 ### Node.js
 
-Node.js 26.12.1以上、27未満を使用します。ローカル開発の使用バージョンは`mise.toml`、CIは`.node-version`、Dockerは`Dockerfile`に指定しています。これらのバージョンは揃えて更新してください。
+Node.js 26.15.0以上、27未満を使用します。ローカル開発の使用バージョンは`mise.toml`、CIは`.node-version`、Dockerは`Dockerfile`に指定しています。これらのバージョンは揃えて更新してください。
 
 ```bash
 mise install
